@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#173d3b">
+  <meta name="description" content="A short, source-based choose-your-path journey through the story of Paul in Acts.">
+  <title>Roads to Rome — Paul in Acts</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="game.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Roads to Rome home">
+      <span class="brand-mark" aria-hidden="true">R</span>
+      <span>Roads to Rome</span>
+    </a>
+    <nav class="header-nav" aria-label="Page navigation">
+      <a class="header-link" href="letters.html">Paul’s letters</a>
+      <a class="header-link" href="#sources">Sources &amp; notes <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main id="top" class="layout">
+    <section class="intro" aria-labelledby="page-title">
+      <div>
+        <p class="eyebrow">Interactive story · Acts 7–28</p>
+        <h1 id="page-title">Roads to <em>Rome</em></h1>
+      </div>
+      <p class="intro-copy">Step into Paul’s journey. Read each scene, make a choice, and follow the story through to its open ending in Acts.</p>
+    </section>
+
+    <section class="game-shell" aria-label="Choose your own adventure game">
+      <div class="game-topline">
+        <span class="game-title"><span class="game-icon" aria-hidden="true">✦</span> PAUL’S JOURNEY</span>
+        <span id="chapter-label" class="chapter-label">Before the journey</span>
+        <span id="step-label" class="step-label">Ready when you are</span>
+      </div>
+      <div class="progress-track" role="progressbar" aria-label="Story progress" aria-valuemin="0" aria-valuemax="8" aria-valuenow="0">
+        <span id="progress-fill"></span>
+      </div>
+      <div class="game-screen">
+        <div id="scene-art" class="scene-art"></div>
+        <article id="story-card" class="story-card" aria-live="polite" aria-atomic="true"></article>
+      </div>
+      <div class="game-controls">
+        <button id="back-button" class="text-button" type="button" hidden>← Previous</button>
+        <button id="restart-button" class="text-button" type="button">Start over</button>
+      </div>
+    </section>
+
+    <aside class="side-note">
+      <p class="eyebrow">A note on the sources</p>
+      <p>The illustrations are imagined scenes, not documentary images. The choices change the perspective you follow; the main events stay grounded in Acts.</p>
+    </aside>
+  </main>
+
+  <section id="sources" class="sources-section" aria-labelledby="sources-title">
+    <div class="sources-inner">
+      <p class="eyebrow">Further reading</p>
+      <h2 id="sources-title">Sources behind the journey</h2>
+      <p class="sources-intro">Research and devotional readings shape the game’s interpretation of Paul’s transformation, travel, and final voyage. Acts supplies the narrative passages; the source notes identify where a scene also draws on another reading.</p>
+      <div class="source-grid">
+        <a class="source-card" href="https://speeches.byu.edu/talks/lloyd-d-newell/walk-in-newness-of-life/" target="_blank" rel="noreferrer">
+          <span class="source-type">Conversion and change · 2014</span>
+          <strong>Newell, “Walk in Newness of Life”</strong>
+          <span>Reads Paul’s Damascus experience as a changed life and an ongoing process of conversion.</span>
+          <span class="source-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="source-card" href="https://speeches.byu.edu/talks/spencer-j-condie/yielding-our-hearts-god/" target="_blank" rel="noreferrer">
+          <span class="source-type">Devotional reading · 1995</span>
+          <strong>Condie, “Yielding Our Hearts to God”</strong>
+          <span>Connects Paul’s conversion with the devotional theme of yielding one’s will to God.</span>
+          <span class="source-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="source-card" href="https://speeches.byu.edu/talks/amy-a-wright/the-divine-pattern-of-deliverance/" target="_blank" rel="noreferrer">
+          <span class="source-type">Deliverance · 2024</span>
+          <strong>Wright, “The Divine Pattern of Deliverance”</strong>
+          <span>A devotional reflection that describes Paul’s journey to Rome through the theme of deliverance.</span>
+          <span class="source-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="source-card" href="https://scholarsarchive.byu.edu/jur/vol2014/iss1/1336/" target="_blank" rel="noreferrer">
+          <span class="source-type">Historical context · 2014</span>
+          <strong>Grey and Holzapfel, “Tracing the Final Journey”</strong>
+          <span>Examines the route from Puteoli toward Rome and the limited detail Acts gives that final leg.</span>
+          <span class="source-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="source-card" href="https://doi.org/10.15699/jbl.1364.2017.291177" target="_blank" rel="noreferrer">
+          <span class="source-type">Literary reading · 2017</span>
+          <strong>Troftgruben, “Slow Sailing in Acts”</strong>
+          <span>Studies the pacing and suspense of Paul’s final sea journey in Acts 27–28.</span>
+          <span class="source-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="source-card" href="https://scriptura.journals.ac.za/pub/article/view/2289" target="_blank" rel="noreferrer">
+          <span class="source-type">Travel and politics · 2025</span>
+          <strong>Punt, “Travels, Politics and Paul”</strong>
+          <span>Considers travel and political context in New Testament accounts of Paul.</span>
+          <span class="source-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="source-card" href="https://www.biblegateway.com/passage/?search=Acts%207-9&version=NRSVUE" target="_blank" rel="noreferrer">
+          <span class="source-type">Narrative text · Acts 7–9</span>
+          <strong>Saul, Stephen, and the Damascus road</strong>
+          <span>Read the opening turning points in Acts.</span>
+          <span class="source-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="source-card" href="https://www.biblegateway.com/passage/?search=Acts%2011-16&version=NRSVUE" target="_blank" rel="noreferrer">
+          <span class="source-type">Narrative text · Acts 11–16</span>
+          <strong>Antioch, the council, and Macedonia</strong>
+          <span>Follow the expanding communities and travel routes.</span>
+          <span class="source-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="source-card" href="https://www.biblegateway.com/passage/?search=Acts%2019-28&version=NRSVUE" target="_blank" rel="noreferrer">
+          <span class="source-type">Narrative text · Acts 19–28</span>
+          <strong>From Ephesus to Rome</strong>
+          <span>Read about the arrest, trials, voyage, and Roman house arrest.</span>
+          <span class="source-arrow" aria-hidden="true">↗</span>
+        </a>
+      </div>
+      <p class="source-caveat">Acts ends with Paul under guard in Rome, teaching visitors for two years. It does not narrate his death or say he wrote letters during this Roman house arrest. Philippians and Philemon describe Paul as a prisoner, but the place and timing of those letters are debated.</p>
+      <div class="letter-links">
+        <a href="https://www.biblegateway.com/passage/?search=Philippians%201&version=NRSVUE" target="_blank" rel="noreferrer">Philippians 1 ↗</a>
+        <a href="https://www.biblegateway.com/passage/?search=Philemon%201&version=NRSVUE" target="_blank" rel="noreferrer">Philemon 1 ↗</a>
+        <a href="https://www.vatican.va/archive/ENG0839/_P10E.HTM" target="_blank" rel="noreferrer">Commentary on Philippians’ uncertain place of writing ↗</a>
+      </div>
+      <section class="works-cited" aria-labelledby="works-cited-title">
+        <p class="eyebrow">MLA citations</p>
+        <h3 id="works-cited-title">Works Cited</h3>
+        <ol>
+          <li><cite>New Revised Standard Version Updated Edition</cite>, National Council of the Churches of Christ in the United States of America, 2021. <cite>Bible Gateway</cite>, <a href="https://www.biblegateway.com/versions/new-revised-standard-version-updated-edition-nrsvue-bible/" target="_blank" rel="noreferrer">biblegateway.com/versions/new-revised-standard-version-updated-edition-nrsvue-bible/</a>. Accessed 2 Nov. 2026.</li>
+          <li>Condie, Spencer J. “Yielding Our Hearts to God.” <cite>BYU Speeches</cite>, 22 Aug. 1995, <a href="https://speeches.byu.edu/talks/spencer-j-condie/yielding-our-hearts-god/" target="_blank" rel="noreferrer">speeches.byu.edu/talks/spencer-j-condie/yielding-our-hearts-god/</a>. Accessed 2 Nov. 2026.</li>
+          <li>Grey, Matthew J., and Richard Neitzel Holzapfel. “‘...And So We Went Toward Rome (Acts 28:14):’ Tracing the Final Journey of the Apostle Paul.” <cite>Journal of Undergraduate Research</cite>, vol. 2014, no. 1, 2014, article 1336, <a href="https://scholarsarchive.byu.edu/jur/vol2014/iss1/1336/" target="_blank" rel="noreferrer">scholarsarchive.byu.edu/jur/vol2014/iss1/1336/</a>. Accessed 2 Nov. 2026.</li>
+          <li>Newell, Lloyd D. “Walk in Newness of Life.” <cite>BYU Speeches</cite>, 11 Apr. 2014, <a href="https://speeches.byu.edu/talks/lloyd-d-newell/walk-in-newness-of-life/" target="_blank" rel="noreferrer">speeches.byu.edu/talks/lloyd-d-newell/walk-in-newness-of-life/</a>. Accessed 2 Nov. 2026.</li>
+          <li>Punt, Jeremy. “Travels, Politics and Paul in the New Testament.” <cite>Scriptura: Journal for Biblical, Theological and Contextual Hermeneutics</cite>, vol. 124, no. 1, 2025, pp. 1–14, <a href="https://doi.org/10.7833/124-1-2289" target="_blank" rel="noreferrer">doi.org/10.7833/124-1-2289</a>. Accessed 2 Nov. 2026.</li>
+          <li>Troftgruben, Troy M. “Slow Sailing in Acts: Suspense in the Final Sea Journey (Acts 27:1–28:15).” <cite>Journal of Biblical Literature</cite>, vol. 136, no. 4, 2017, pp. 949–68, <a href="https://doi.org/10.15699/jbl.1364.2017.291177" target="_blank" rel="noreferrer">doi.org/10.15699/jbl.1364.2017.291177</a>. Accessed 2 Nov. 2026.</li>
+          <li>Wright, Amy A. “The Divine Pattern of Deliverance.” <cite>BYU Speeches</cite>, 5 Nov. 2024, <a href="https://speeches.byu.edu/talks/amy-a-wright/the-divine-pattern-of-deliverance/" target="_blank" rel="noreferrer">speeches.byu.edu/talks/amy-a-wright/the-divine-pattern-of-deliverance/</a>. Accessed 2 Nov. 2026.</li>
+          <li>Huntsman, Eric D. “The Occasional Nature, Composition, and Structure of Paul’s Letters.” <cite>Learn of Me: History and Teachings of the New Testament</cite>, edited by John Hilton III and Nicholas J. Frederick, Religious Studies Center, Brigham Young University, <a href="https://rsc.byu.edu/learn-me/occasional-nature-composition-structure-pauls-letters" target="_blank" rel="noreferrer">rsc.byu.edu/learn-me/occasional-nature-composition-structure-pauls-letters</a>. Accessed 4 Nov. 2026.</li>
+        </ol>
+      </section>
+      <p class="site-credit">Made as a classroom project draft · Story choices are interpretive, not claims about what happened.</p>
+    </div>
+  </section>
+
+  <footer class="site-footer"><span>Roads to Rome</span><span>Acts 7–28 · with a letters epilogue</span></footer>
+</body>
+</html>
